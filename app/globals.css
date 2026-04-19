@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+/* Warm spiritual palette + typography tokens for Tailwind v4 */
+@theme inline {
+  --color-cream-50: #fffbf7;
+  --color-cream-100: #fdf4e7;
+  --color-cream-200: #f6e5cc;
+  --color-earth-700: #3f332b;
+  --color-earth-800: #2c221c;
+  --color-earth-900: #1f1814;
+  --color-saffron-500: #c45c26;
+  --color-saffron-600: #a34a1e;
+  --color-gold-200: #f3dfa4;
+  --color-gold-300: #e7c97a;
+  --color-gold-400: #d4a84b;
+  --color-gold-500: #b8892f;
+  --color-lotus-600: #4f6f55;
+  --color-lotus-700: #3f5a44;
+  --font-sans: var(--font-body), var(--font-telugu), system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: only light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(
+      circle at 20% 0%,
+      color-mix(in oklab, var(--color-cream-100) 85%, white),
+      transparent 55%
+    ),
+    var(--color-cream-50);
+  color: var(--color-earth-900);
+}
+
+/**
+ * Telugu (te): prioritize Noto Sans Telugu, relax line-height, and undo
+ * tight/wide letter-spacing from Tailwind utilities — tracking hurts Indic scripts.
+ */
+:lang(te) {
+  font-family: var(--font-telugu), var(--font-body), "Noto Sans Telugu", system-ui,
+    sans-serif;
+  line-height: 1.65;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+:lang(te) h1 {
+  line-height: 1.28;
+  text-wrap: balance;
+}
+
+:lang(te) h2,
+:lang(te) h3 {
+  line-height: 1.34;
+  text-wrap: balance;
+}
+
+:lang(te) p,
+:lang(te) li,
+:lang(te) dt,
+:lang(te) dd {
+  line-height: 1.7;
+}
+
+:lang(te) .tracking-tight,
+:lang(te) .tracking-wide,
+:lang(te) .tracking-wider,
+:lang(te) [class*="tracking-"] {
+  letter-spacing: normal;
+}
+
+:lang(te) .uppercase {
+  text-transform: none;
+}
+
+/* Visible focus for keyboard users */
+:focus-visible {
+  outline: 3px solid color-mix(in oklab, var(--color-gold-400) 70%, white);
+  outline-offset: 3px;
+}
+
+/* Screen-reader only utility (skip link) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.skip-link:focus {
+  position: fixed;
+  z-index: 60;
+  left: 1rem;
+  top: 1rem;
+  width: auto;
+  height: auto;
+  margin: 0;
+  clip: auto;
+  overflow: visible;
+  white-space: normal;
+  border-radius: 9999px;
+  padding: 0.75rem 1rem;
+  background: var(--color-earth-900);
+  color: var(--color-cream-50);
+  font-weight: 600;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
