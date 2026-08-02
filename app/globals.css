@@ -115,3 +115,43 @@ body {
   font-weight: 600;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
 }
+
+@keyframes event-ticker-slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.event-ticker-track {
+  animation: event-ticker-slide 22s linear infinite;
+}
+
+.event-ticker-track > p {
+  min-width: 100vw;
+  justify-content: center;
+}
+
+.event-ticker:hover .event-ticker-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .event-ticker-track {
+    width: 100%;
+    animation: none;
+  }
+
+  .event-ticker-track > p:first-child {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .event-ticker-copy {
+    display: none;
+  }
+}

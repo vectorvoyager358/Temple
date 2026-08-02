@@ -19,9 +19,6 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 sm:flex-row sm:items-start sm:justify-between sm:px-6 lg:px-8">
         <div className="max-w-xl space-y-2">
           <p className="text-sm font-semibold text-earth-900">{t("navBrand")}</p>
-          <p className="text-sm leading-relaxed text-earth-800/90">
-            {t("footerTrust")}
-          </p>
         </div>
         <div>
           <p className="text-xs font-semibold uppercase tracking-wide text-earth-700">

@@ -7,7 +7,7 @@ export function About() {
   const { t } = useLanguage();
 
   return (
-    <Section id="about" className="py-16 sm:py-20">
+    <Section id="about" className="py-12 sm:py-16">
       <div className="mx-auto max-w-3xl text-center">
         <h2 className="text-3xl font-semibold text-earth-900 sm:text-4xl">
           {t("aboutTitle")}
@@ -17,7 +17,7 @@ export function About() {
         </p>
       </div>
 
-      <div className="mt-12 grid gap-8 lg:grid-cols-2">
+      <div className="mt-8 grid gap-6 lg:grid-cols-2">
         <article className="rounded-3xl border border-cream-200 bg-white/70 p-8 shadow-sm">
           <h3 className="text-xl font-semibold text-earth-900">
             {t("aboutTemple1Title")}

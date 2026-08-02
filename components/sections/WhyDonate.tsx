@@ -15,7 +15,7 @@ export function WhyDonate() {
   return (
     <Section
       id="why"
-      className="border-y border-cream-200/80 bg-cream-100/40 py-16 sm:py-20"
+      className="border-y border-cream-200/80 bg-cream-100/40 py-12 sm:py-16"
     >
       <div className="mx-auto max-w-3xl text-center">
         <h2 className="text-3xl font-semibold text-earth-900 sm:text-4xl">
@@ -26,7 +26,7 @@ export function WhyDonate() {
         </p>
       </div>
 
-      <div className="mt-12 grid gap-6 md:grid-cols-3">
+      <div className="mt-8 grid gap-6 md:grid-cols-3">
         {points.map((item, index) => (
           <article
             key={item.title}
@@ -45,7 +45,7 @@ export function WhyDonate() {
         ))}
       </div>
 
-      <div className="mx-auto mt-10 max-w-3xl rounded-3xl border border-lotus-700/15 bg-lotus-600/10 p-8 text-center">
+      <div className="mx-auto mt-8 max-w-3xl rounded-3xl border border-lotus-700/15 bg-lotus-600/10 p-6 text-center">
         <h3 className="text-xl font-semibold text-earth-900">
           {t("whyTransparencyTitle")}
         </h3>
