@@ -4,7 +4,6 @@ import { useState } from "react";
 import { useLanguage } from "@/lib/i18n-context";
 import type { Locale } from "@/lib/translations";
 import { ButtonLink } from "@/components/ui/ButtonLink";
-import { RAZORPAY_DONATION_URL } from "@/lib/constants";
 
 const links = [
   { href: "#about", key: "navAbout" as const },
@@ -72,11 +71,9 @@ export function Navbar() {
           </div>
 
           <ButtonLink
-            href={RAZORPAY_DONATION_URL}
+            href="#donate"
             variant="primary"
             className="hidden px-4 py-2 text-xs sm:text-sm md:inline-flex"
-            target="_blank"
-            rel="noopener noreferrer"
           >
             {t("navDonateCta")}
           </ButtonLink>
@@ -139,11 +136,9 @@ export function Navbar() {
               </div>
             </div>
             <ButtonLink
-              href={RAZORPAY_DONATION_URL}
+              href="#donate"
               variant="primary"
               className="mt-3 w-full"
-              target="_blank"
-              rel="noopener noreferrer"
               onClick={() => setOpen(false)}
             >
               {t("navDonateCta")}

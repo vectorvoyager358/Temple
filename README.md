@@ -23,12 +23,12 @@ npm start
 - [`app/globals.css`](app/globals.css) — Tailwind v4 theme tokens (cream / saffron / gold), smooth scrolling, focus styles.
 - [`lib/translations.ts`](lib/translations.ts) — all user-visible strings for `en` and `te`.
 - [`lib/i18n-context.tsx`](lib/i18n-context.tsx) — `LanguageProvider`, `useLanguage()`, and `document.documentElement.lang` sync.
-- [`lib/constants.ts`](lib/constants.ts) — Razorpay placeholder URL (swap for your live link).
+- [`lib/constants.ts`](lib/constants.ts) — direct UPI and bank-transfer display details.
 - [`components/`](components/) — layout primitives, sections, and UI helpers.
 
-## Razorpay
+## Donation details
 
-Replace `RAZORPAY_DONATION_URL` in [`lib/constants.ts`](lib/constants.ts) with your real payment link when ready.
+Update `DONATION_DETAILS` in [`lib/constants.ts`](lib/constants.ts) when the bank account is ready.
 
 ## License
 

@@ -1,6 +1,7 @@
 "use client";
 
 import { SkipLink } from "@/components/layout/SkipLink";
+import { EventBanner } from "@/components/layout/EventBanner";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { StickyDonateBar } from "@/components/layout/StickyDonateBar";
@@ -15,6 +16,7 @@ export function HomePage() {
   return (
     <div className="flex min-h-dvh flex-col">
       <SkipLink />
+      <EventBanner />
       <Navbar />
       <main
         id="main"

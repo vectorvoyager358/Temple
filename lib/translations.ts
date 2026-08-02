@@ -22,12 +22,11 @@ export type Dictionary = {
   langTelugu: string;
   openMenu: string;
   closeMenu: string;
+  eventLabel: string;
+  eventAnnouncement: string;
   heroEyebrow: string;
   heroTitle: string;
-  heroSubtitle: string;
   heroMessage: string;
-  heroPrimaryCta: string;
-  heroSecondaryCta: string;
   heroImageAlt: string;
   aboutTitle: string;
   aboutLead: string;
@@ -45,34 +44,43 @@ export type Dictionary = {
   whyPoint3Body: string;
   whyTransparencyTitle: string;
   whyTransparencyBody: string;
+  donateEyebrow: string;
   donateTitle: string;
   donateLead: string;
-  donatePresetsLegend: string;
-  donatePresetHint: string;
-  donateExternalCta: string;
-  donateTrustLine: string;
-  donatePresetNote: string;
+  donateUpiTitle: string;
+  donateUpiHint: string;
+  donateBankTitle: string;
+  donateBankHint: string;
+  donateAccountName: string;
+  donateBankName: string;
+  donateAccountNumber: string;
+  donateIfsc: string;
+  donateComingSoon: string;
+  donateCopy: string;
+  donateCopied: string;
   galleryTitle: string;
-  galleryLead: string;
+  galleryCarouselLabel: string;
+  galleryPrevious: string;
+  galleryNext: string;
+  galleryGoToImage: string;
   galleryImageAlt1: string;
   galleryImageAlt2: string;
   galleryImageAlt3: string;
   galleryImageAlt4: string;
   galleryImageAlt5: string;
-  galleryImageAlt6: string;
   contactTitle: string;
   contactLead: string;
   contactEmailLabel: string;
   contactPhoneLabel: string;
-  contactAddressLabel: string;
-  contactEmailAction: string;
-  contactMessageLabel: string;
-  contactMessagePlaceholder: string;
-  contactFormNote: string;
+  contactAddressesLabel: string;
+  contactPochammaAddressLabel: string;
+  contactShivalayamAddressLabel: string;
+  contactMapLabel: string;
+  contactOpenMap: string;
   contactEmailValue: string;
   contactPhoneValue: string;
-  contactAddressValue: string;
-  footerTrust: string;
+  contactPochammaAddressValue: string;
+  contactShivalayamAddressValue: string;
   footerNav: string;
   footerRights: string;
 };
@@ -96,79 +104,71 @@ export const translations: Record<Locale, Dictionary> = {
     langTelugu: "తెలుగు",
     openMenu: "Open menu",
     closeMenu: "Close menu",
-    heroEyebrow: "A humble seva for two sacred spaces",
-    heroTitle: "Help build two temples that will serve generations",
-    heroSubtitle: "One donation flow. Clear intent. Calm, careful stewardship.",
-    heroMessage:
-      "Your offering supports stone, craft, daily worship, and community gathering—so devotion has a steady home in two villages we serve with love.",
-    heroPrimaryCta: "Donate now",
-    heroSecondaryCta: "Learn about the project",
+    eventLabel: "Upcoming event",
+    eventAnnouncement:
+      "Pochamma Temple • August 15: Vigraha Prathistha • August 16: Bonalu celebrations",
+    heroEyebrow: "Building two community temples",
+    heroTitle: "Help build Bharath Nagar’s temples",
+    heroMessage: "Your donation supports Shivalayam and Pochamma Temple construction.",
     heroImageAlt:
       "Adiyogi Shiva statue at twilight with golden pavilion lights below",
-    aboutTitle: "Two temples, one heartfelt purpose",
-    aboutLead:
-      "We are raising resources together for two temple sites—each rooted in local tradition, each meant to be a refuge for prayer, learning, and seva.",
+    aboutTitle: "Two temples, one purpose",
+    aboutLead: "Sacred spaces for worship, festivals, and community.",
     aboutTemple1Title: "Shivalayam",
-    aboutTemple1Body:
-      "Planned as the village’s primary shrine for daily arati, festivals, and annadanam. The design favors simple stone courts, shaded mandapams, and quiet corners for personal prayer.",
+    aboutTemple1Body: "A home for daily worship, festivals, and annadanam.",
     aboutTemple2Title: "Pochamma Temple",
-    aboutTemple2Body:
-      "Focused on youth and families: weekly pravachanam, cultural classes, and a small library. The goal is a warm hall where elders teach and children learn with respect.",
-    whyTitle: "Why your donation matters",
-    whyLead:
-      "Temple construction is slow, careful work—materials, skilled artisans, safety, and blessings move together. Your support keeps the work dignified and uninterrupted.",
-    whyPoint1Title: "Direct impact on sacred infrastructure",
-    whyPoint1Body:
-      "Funds help foundations, roofing, sanctum finishes, drainage, and basic utilities—so the temples remain safe and serene for decades.",
-    whyPoint2Title: "Community rhythm",
-    whyPoint2Body:
-      "A finished temple anchors weekly gatherings, pilgrim hospitality, and service during difficult times—especially for elders and children.",
-    whyPoint3Title: "No donor tracking in this phase",
-    whyPoint3Body:
-      "This MVP does not collect donor profiles. If you need a receipt, please email us after payment with your transaction reference.",
-    whyTransparencyTitle: "Transparency, plainly stated",
-    whyTransparencyBody:
-      "We publish periodic updates (photos and short notes) as milestones are completed. For questions, reach out—human answers, not automated scripts.",
+    aboutTemple2Body: "A welcoming place for families, traditions, and gatherings.",
+    whyTitle: "Your support builds",
+    whyLead: "Every donation helps move construction forward.",
+    whyPoint1Title: "Construction",
+    whyPoint1Body: "Supports foundations, roofing, finishes, and utilities.",
+    whyPoint2Title: "Community",
+    whyPoint2Body: "Creates lasting spaces for worship and gatherings.",
+    whyPoint3Title: "Receipts",
+    whyPoint3Body: "Email your transaction reference if you need a receipt.",
+    whyTransparencyTitle: "Project updates",
+    whyTransparencyBody: "We share photos and milestone updates.",
+    donateEyebrow: "Donation details",
     donateTitle: "Make your offering",
-    donateLead:
-      "Choose a suggested amount as a gentle guide, then continue to our secure Razorpay page. You can change the amount on the payment screen.",
-    donatePresetsLegend: "Suggested amounts (optional)",
-    donatePresetHint: "Selecting an amount is optional and does not process payment by itself.",
-    donateExternalCta: "Continue to secure payment",
-    donateTrustLine: "You will leave this site to complete payment on Razorpay.",
-    donatePresetNote: "UI only — adjust the final amount on Razorpay.",
+    donateLead: "Donate with PhonePe or Google Pay. Bank details are coming soon.",
+    donateUpiTitle: "Pay with a UPI app",
+    donateUpiHint: "Use this mobile number in either app.",
+    donateBankTitle: "Bank transfer",
+    donateBankHint: "Details will be published soon.",
+    donateAccountName: "Account holder",
+    donateBankName: "Bank name",
+    donateAccountNumber: "Account number",
+    donateIfsc: "IFSC code",
+    donateComingSoon: "Coming soon",
+    donateCopy: "Copy number for",
+    donateCopied: "Number copied",
     galleryTitle: "Sacred glimpses",
-    galleryLead:
-      "Moments of devotion, temple beauty, and the spirit behind Bharath Nagar Shivalayam.",
+    galleryCarouselLabel: "Sacred glimpses image carousel",
+    galleryPrevious: "Previous image",
+    galleryNext: "Next image",
+    galleryGoToImage: "Go to image",
     galleryImageAlt1:
-      "Illustration of Lord Shiva seated in meditation with trishula and soft blue light",
+      "Arch",
     galleryImageAlt2:
-      "Brightly painted South Indian temple mandapa at dusk with ornate roof sculptures",
-    galleryImageAlt3:
-      "Goddess Annapurna adorned with garlands, holding a ladle of rice and a bowl",
-    galleryImageAlt4:
-      "Ornately decorated Devi idol with lime and flower garlands in the sanctum",
-    galleryImageAlt5:
-      "Adiyogi Shiva statue at twilight with a warmly lit pavilion at the base",
-    galleryImageAlt6:
-      "Large seated Shiva statue with trishula before a dramatic rock façade",
+      "Ammavaru",
+    galleryImageAlt3: "Temple progress",
+    galleryImageAlt4: "Temple progress",
+    galleryImageAlt5: "Old temple",
     contactTitle: "Contact the seva team",
-    contactLead:
-      "Write to us for receipts, volunteer days, or clarifications. We respond as quickly as we can.",
+    contactLead: "For receipts or questions, contact us directly.",
     contactEmailLabel: "Email",
     contactPhoneLabel: "Phone",
-    contactAddressLabel: "Address",
-    contactEmailAction: "Send email",
-    contactMessageLabel: "Message",
-    contactMessagePlaceholder:
-      "Write a short note (not sent yet—this MVP has no backend).",
-    contactFormNote:
-      "Fields are read-only for now; use your email app with the button above.",
+    contactAddressesLabel: "Temple addresses",
+    contactPochammaAddressLabel: "Pochamma Temple",
+    contactShivalayamAddressLabel: "Shivalayam",
+    contactMapLabel: "Map",
+    contactOpenMap: "Open in Google Maps",
     contactEmailValue: "bharathnagarshivalayam.org",
     contactPhoneValue: "+91 8688331892",
-    contactAddressValue:
-      "Bharath Nagar, LB Nagar\n Telangana — 500074",
-    footerTrust: "Built with care. Updated with honesty.",
+    contactPochammaAddressValue:
+      "Road No. 1, Bharath Nagar, LB Nagar\nHyderabad, Telangana — 500074",
+    contactShivalayamAddressValue:
+      "Road No. 5, Bharath Nagar, LB Nagar\nHyderabad, Telangana — 500074",
     footerNav: "On this page",
     footerRights: "All rights reserved.",
   },
@@ -190,82 +190,74 @@ export const translations: Record<Locale, Dictionary> = {
     langTelugu: "తెలుగు",
     openMenu: "మెనూ తెరవండి",
     closeMenu: "మెనూ మూసివేయండి",
-    heroEyebrow: "రెండు పవిత్ర స్థలాలకు మా నమ్ర సేవ",
-    heroTitle:
-      "తరతరాల పాటు నిలిచే రెండు ఆలయాల నిర్మాణానికి మీ చేయూత అవసరం",
-    heroSubtitle:
-      "ఒకే చెల్లింపు మార్గం. స్పష్టమైన ఉద్దేశం. జాగ్రత్తగా, భద్రతగా నిర్వహణ.",
-    heroMessage:
-      "మీ విరాళం రాతి శిల్పం, శిల్పుల కష్టం, నిత్య పూజాక్రమాలు, గ్రామ సముదాయ సమావేశాలకు తోడ్పడుతుంది—మనం సేవిస్తున్న రెండు ప్రాంతాల్లో భక్తికి శాశ్వత ఆశ్రయం ఏర్పడేందుకు.",
-    heroPrimaryCta: "విరాళం ఇవ్వండి",
-    heroSecondaryCta: "ఆలయాల గురించి తెలుసుకోండి",
+    eventLabel: "రాబోయే వేడుకలు",
+    eventAnnouncement:
+      "పోచమ్మ ఆలయం • ఆగస్టు 15: విగ్రహ ప్రతిష్ఠ • ఆగస్టు 16: బోనాల వేడుకలు",
+    heroEyebrow: "రెండు సామూహిక ఆలయాల నిర్మాణం",
+    heroTitle: "భారత్ నగర్ ఆలయాల నిర్మాణానికి తోడ్పడండి",
+    heroMessage: "మీ విరాళం శివాలయం, పోచమ్మ ఆలయ నిర్మాణానికి సహాయపడుతుంది.",
     heroImageAlt:
       "సాయంకాలపు నీలి ఆకాశంలో అదియోగి శివ విగ్రహం; కింద వెలుగుతున్న మండపం",
-    aboutTitle: "రెండు ఆలయాలు — ఒకే భక్తి, ఒకే లక్ష్యం",
-    aboutLead:
-      "స్థానిక ఆచారాలకు, సంప్రదాయానికి కట్టుబడి ఉన్న రెండు ఆలయ ప్రాంగణాల కోసం కలిసి వనరులు సమకూరుస్తున్నాం. ప్రార్థనకు, ధర్మబోధనకు, సేవకు ఇవి శాశ్వత ఆశ్రయాలుగా నిలవాలన్నదే మా కోరిక.",
+    aboutTitle: "రెండు ఆలయాలు — ఒకే లక్ష్యం",
+    aboutLead: "పూజలు, పండుగలు, సమాజ సేవకు పవిత్ర స్థలాలు.",
     aboutTemple1Title: "శివాలయం",
-    aboutTemple1Body:
-      "నిత్య ఆరతి, పండుగలు, అన్నదానం వంటి కార్యక్రమాలకు గ్రామానికి ప్రధాన ఆధ్యాత్మిక కేంద్రంగా ఈ శివాలయం రూపొందుతోంది. రాతి ప్రాంగణాలు, నీడనిచ్చే మండపాలు, వ్యక్తిగత ధ్యానానికి ప్రశాంత మూలలు—ఇవి ప్రణాళికలోని ముఖ్యాంశాలు.",
+    aboutTemple1Body: "నిత్య పూజలు, పండుగలు, అన్నదానానికి ఒక పవిత్ర స్థలం.",
     aboutTemple2Title: "శ్రీ పోచమ్మ తల్లి ఆలయం",
-    aboutTemple2Body:
-      "యువత, కుటుంబాల కోసం ప్రత్యేక దృష్టి: వారంవారం ప్రవచనాలు, సాంస్కృతిక తరగతులు, చిన్న గ్రంథాలయం. పెద్దల బోధన, పిల్లల గౌరవభావం—ఈ వాతావరణంలో పెరిగే ఒక వెచ్చని సభామండపం ఇది.",
-    whyTitle: "మీ విరాళం ఎందుకు అమూల్యం?",
-    whyLead:
-      "ఆలయ నిర్మాణం నెమ్మదిగా, జాగ్రత్తగా సాగాల్సిన పని. రాళ్లు, శిల్పుల నైపుణ్యం, భద్రత, దైవానుగ్రహం—వన్నీ కలిసి ముందుకు సాగాలి. మీ మద్దతు ఈ పనికి గౌరవం, నిరంతరతను ఇస్తుంది.",
-    whyPoint1Title: "పవిత్ర నిర్మాణానికి నేరుగా తోడ్పాటు",
-    whyPoint1Body:
-      "మీ విరాళాలు పునాదులు, పైకప్పు, గర్భాలయ అలంకరణ, డ్రైనేజీ, విద్యుత్తు వంటి మౌలిక అంశాలకు ఉపయోగపడతాయి—దశాబ్దాల తరబడి ఆలయాలు సురక్షితంగా, ప్రశాంతంగా నిలవడానికి.",
-    whyPoint2Title: "గ్రామ జీవనానికి ఒక నడుము",
-    whyPoint2Body:
-      "పూర్తయిన ఆలయం వారపు కార్యక్రమాలకు, యాత్రికుల అతిథ్యానికి, కష్టకాలంలో అండగా నిలుస్తుంది—ముఖ్యంగా వృద్ధులకు, చిన్నారులకు.",
-    whyPoint3Title: "ఈ దశలో దాతల వివరాల నమోదు లేదు",
-    whyPoint3Body:
-      "ప్రస్తుతం మేము దాతల వ్యక్తిగత వివరాలను నమోదు చేయము. రసీదు కావాలంటే చెల్లింపు తర్వాత లావాదేవీ సంఖ్యతో మాకు ఇమెయిల్ చేయండి.",
-    whyTransparencyTitle: "పారదర్శకత — స్పష్టంగా చెప్పడం",
-    whyTransparencyBody:
-      "ప్రతి ముఖ్యమైన మలుపులో ఫోటోలు, చిన్న గమనికలతో మీకు తెలియజేస్తాము. సందేహాలుంటే సంప్రదించండి—యంత్ర స్పందన కాదు, మనుషుల స్పందన.",
-    donateTitle: "మీ అంగీకారం",
-    donateLead:
-      "సూచిత మొత్తాన్ని సూచనగా ఎంచుకోండి, తర్వాత సురక్షిత Razorpay పేజీకి వెళ్లండి. చెల్లింపు తెరపై మొత్తాన్ని మార్చుకోవచ్చు.",
-    donatePresetsLegend: "సూచిత మొత్తాలు (ఐచ్ఛికం)",
-    donatePresetHint:
-      "మొత్తం ఎంచుకోవడం ఐచ్ఛికం; అదే చెల్లింపును ప్రారంభించదు.",
-    donateExternalCta: "సురక్షిత చెల్లింపుకు కొనసాగించండి",
-    donateTrustLine: "Razorpayలో చెల్లింపు పూర్తి చేయడానికి ఈ సైటు నుండి బయటకు వెళ్తారు.",
-    donatePresetNote: "ఇది UI మాత్రమే—చివరి మొత్తాన్ని Razorpayలో సరిచేయండి.",
+    aboutTemple2Body: "కుటుంబాలు, సంప్రదాయాలు, సమావేశాలకు ఆహ్వానించే స్థలం.",
+    whyTitle: "మీ సహాయం నిర్మిస్తుంది",
+    whyLead: "ప్రతి విరాళం నిర్మాణాన్ని ముందుకు తీసుకెళ్తుంది.",
+    whyPoint1Title: "నిర్మాణం",
+    whyPoint1Body: "పునాదులు, పైకప్పు, అలంకరణ, మౌలిక సదుపాయాలకు సహాయం.",
+    whyPoint2Title: "సమాజం",
+    whyPoint2Body: "పూజలు, సమావేశాలకు శాశ్వత స్థలాలను నిర్మిస్తుంది.",
+    whyPoint3Title: "రసీదులు",
+    whyPoint3Body: "రసీదు కోసం లావాదేవీ సంఖ్యను ఇమెయిల్ చేయండి.",
+    whyTransparencyTitle: "నిర్మాణ సమాచారం",
+    whyTransparencyBody: "ఫోటోలు, ముఖ్యమైన పురోగతి వివరాలను పంచుకుంటాము.",
+    donateEyebrow: "విరాళం వివరాలు",
+    donateTitle: "మీ విరాళం సమర్పించండి",
+    donateLead: "PhonePe లేదా Google Pay ద్వారా విరాళం ఇవ్వండి. బ్యాంక్ వివరాలు త్వరలో.",
+    donateUpiTitle: "UPI యాప్‌తో చెల్లించండి",
+    donateUpiHint: "ఈ నంబరును ఏ యాప్‌లోనైనా ఉపయోగించండి.",
+    donateBankTitle: "బ్యాంక్ బదిలీ",
+    donateBankHint: "వివరాలు త్వరలో ప్రచురిస్తాము.",
+    donateAccountName: "ఖాతాదారుని పేరు",
+    donateBankName: "బ్యాంక్ పేరు",
+    donateAccountNumber: "ఖాతా నంబరు",
+    donateIfsc: "IFSC కోడ్",
+    donateComingSoon: "త్వరలో",
+    donateCopy: "నంబరును కాపీ చేయండి:",
+    donateCopied: "నంబరు కాపీ అయింది",
     galleryTitle: "పవిత్ర దృశ్యాలు",
-    galleryLead:
-      "భారత్ నగర్ శివాలయం వెనుక ఉన్న భక్తి, ఆలయ అందం, ఆధ్యాత్మికతకు చిహ్నాలు.",
+    galleryCarouselLabel: "పవిత్ర దృశ్యాల చిత్రమాలిక",
+    galleryPrevious: "మునుపటి చిత్రం",
+    galleryNext: "తదుపరి చిత్రం",
+    galleryGoToImage: "ఈ చిత్రానికి వెళ్లండి",
     galleryImageAlt1:
-      "నీలిమి వెలుగులో ధ్యానంలో కూరున్న శివుడు, త్రిశూలంతో చిత్రణ",
+      "కమాన్",
     galleryImageAlt2:
-      "సాయంకాలంలో అలంకారమైన దక్షిణ భారతీయ ఆలయ మండపం, రంగురంగుల కప్పు శిల్పాలు",
+      "అమ్మవరు",
     galleryImageAlt3:
-      "అన్నపూర్ణ దేవి విగ్రహం—పూల మాలలు, అన్నం గరిటె మరియు గిన్నె",
+      "ఆలయ నిర్మాణం 01",
     galleryImageAlt4:
-      "గర్భగుడిలో నిమ్మకాయ, పూల మాలలతో అలంకరించిన దేవి విగ్రహం",
+      "ఆలయ నిర్మాణం 02",
     galleryImageAlt5:
-      "సాయంకాలంలో అదియోగి శివ విగ్రహం, కింద వెలుగుతున్న మండపం",
-    galleryImageAlt6:
-      "రాతి నేపథ్యంలో త్రిశూలంతో కూరున్న పెద్ద శివ విగ్రహం",
+      "పురాతన ఆలయం",
     contactTitle: "సేవా బృందాన్ని అడగండి",
-    contactLead:
-      "రసీదులు, స్వయంసేవా రోజులు, సందేహాల కోసం రాయండి. మేము వీలైనంత త్వరగా స్పందిస్తాం.",
+    contactLead: "రసీదులు లేదా ప్రశ్నల కోసం నేరుగా సంప్రదించండి.",
     contactEmailLabel: "ఇమెయిల్",
     contactPhoneLabel: "ఫోన్ నంబరు",
-    contactAddressLabel: "చిరునామా",
-    contactEmailAction: "ఇమెయిల్ పంపండి",
-    contactMessageLabel: "మీ సందేశం",
-    contactMessagePlaceholder:
-      "చిన్న సందేశం వ్రాయండి (ఇంకా పంపబడదు—ఈ పేజీకి సేవర్ జోడింపు లేదు).",
-    contactFormNote:
-      "ఇక్కడి పొలాలు ఇంకా పనిచేయవు; పైనున్న బటన్ ద్వారా మీ ఇమెయిల్ ద్వారా మాకు రాయండి.",
+    contactAddressesLabel: "ఆలయాల చిరునామాలు",
+    contactPochammaAddressLabel: "పోచమ్మ ఆలయం",
+    contactShivalayamAddressLabel: "శివాలయం",
+    contactMapLabel: "మ్యాప్",
+    contactOpenMap: "Google Mapsలో తెరవండి",
     contactEmailValue: "bharathnagarshivalayam.org",
     contactPhoneValue: "+91 8688331892",
-    contactAddressValue:
-      "సముదాయ సేవా కార్యాలయం\nPlaceholder వీధి, Sample Town\nఆంధ్రప్రదేశ్ / తెలంగాణ, భారతదేశం — 000000",
-    footerTrust: "జాగ్రత్తగా నిర్మిస్తాం. నిజాయితీగా నవీకరిస్తాం.",
+    contactPochammaAddressValue:
+      "రోడ్ నం. 1, భారత్ నగర్, ఎల్‌బీ నగర్\nహైదరాబాద్, తెలంగాణ — 500074",
+    contactShivalayamAddressValue:
+      "రోడ్ నం. 5, భారత్ నగర్, ఎల్‌బీ నగర్\nహైదరాబాద్, తెలంగాణ — 500074",
     footerNav: "ఈ పేజీలోని లింకులు",
     footerRights: "అన్ని హక్కులూ యథావత్తు.",
   },
